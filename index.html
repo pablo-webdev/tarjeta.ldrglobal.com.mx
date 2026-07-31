@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IMDSUR — Tarjeta Digital</title>
+    <meta
+      name="description"
+      content="Insumos Médicos Del Sureste. Compra, venta, soporte y remanufactura de equipo médico hospitalario."
+    />
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="media/favicon-nuevo.png" />
+
+    <!-- Font Awesome (CORREGIDO) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="Tarjeta digital IMDSUR">
+        <!-- HEADER -->
+        <header class="header">
+          <div class="logoRow">
+            <!-- LOGO -->
+            <img
+              class="logo"
+              src="media/logo-nuevo.png"
+              alt="Insumos Médicos Del Sureste"
+            />
+          </div>
+
+          <h1 class="brandName">IMDSUR</h1>
+          <p class="brandTagline">
+            Compra, venta y soporte técnico de equipo médico hospitalario,
+            nacional e importado.
+          </p>
+
+          <div class="quickActions">
+            <button class="btn btnPrimary" id="btnSaveContact" type="button">
+              <i class="fa-solid fa-address-card"></i>
+              Guardar contacto
+            </button>
+
+            <a
+              class="btn btnOutline"
+              href="https://wa.me/529612502903"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+              WhatsApp
+            </a>
+
+            <a class="btn btnOutline" href="tel:+529612502903">
+              <i class="fa-solid fa-phone"></i>
+              Llamar
+            </a>
+          </div>
+        </header>
+
+        <!-- SERVICES -->
+        <section class="section">
+          <h2 class="sectionTitle">
+            <i class="fa-solid fa-notes-medical"></i> Servicios
+          </h2>
+
+          <ul class="services" role="list">
+            <li class="serviceItem">
+              <i class="fa-solid fa-truck-medical"></i> Venta de Equipo Médico
+            </li>
+            <li class="serviceItem">
+              <i class="fa-solid fa-globe"></i> Insumos de Importación
+            </li>
+            <li class="serviceItem">
+              <i class="fa-solid fa-screwdriver-wrench"></i> Soporte Técnico
+            </li>
+            <li class="serviceItem">
+              <i class="fa-solid fa-gears"></i> Remanufactura de Equipos
+            </li>
+          </ul>
+        </section>
+
+        <!-- LINKS -->
+        <section class="section">
+          <h2 class="sectionTitle"><i class="fa-solid fa-link"></i> Enlaces</h2>
+
+          <div class="linkGrid">
+            <!-- Facebook -->
+            <a
+              class="linkCard"
+              href="https://www.facebook.com/imdsur13ventas"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="linkIcon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></span>
+              <span class="linkText">
+                <span class="linkLabel">Síguenos en Facebook</span>
+                <span class="linkValue">IMDSUR Ventas</span>
+              </span>
+            </a>
+
+            <!-- Ubicación / Maps -->
+            <a
+              class="linkCard"
+              href="https://maps.google.com/?q=Calle+6a+oriente+sur+332+col.+copoya+Tuxtla+Gutierrez+chiapas"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="linkIcon"
+                ><i class="fa-solid fa-location-dot"></i
+              ></span>
+              <span class="linkText">
+                <span class="linkLabel">Ubicación</span>
+                <span class="linkValue"
+                  >Calle 6a oriente sur #332 copoya - Tuxtla gutierrez,
+                  chiapas.</span
+                >
+              </span>
+            </a>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section">
+          <h2 class="sectionTitle">
+            <i class="fa-solid fa-address-book"></i> Contacto Directo
+          </h2>
+
+          <div class="cols">
+            <!-- Phones -->
+            <div class="panel">
+              <div class="panelTitle">
+                <i class="fa-solid fa-phone-volume"></i> Atención a clientes
+              </div>
+              <div class="list">
+                <a class="listItem" href="tel:+529612502903">
+                  <span class="itemLeft">
+                    <span class="pill">Ventas y Soporte</span>
+                    <span class="itemMain">961 250 2903</span>
+                  </span>
+                  <i class="fa-solid fa-angle-right itemArrow"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Emails -->
+            <div class="panel">
+              <div class="panelTitle">
+                <i class="fa-solid fa-envelope"></i> Correo
+              </div>
+              <div class="list">
+                <a class="listItem" href="mailto:imdsur_sensores@hotmail.com">
+                  <span class="itemLeft">
+                    <span class="pill">Principal</span>
+                    <span class="itemMain">imdsur_sensores@hotmail.com</span>
+                  </span>
+                  <i class="fa-solid fa-angle-right itemArrow"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ctaRow">
+            <button class="btn btnOutline" id="btnCopyLink" type="button">
+              <i class="fa-solid fa-copy"></i> Copiar link de la tarjeta
+            </button>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <span>© <span id="year"></span> IMDSUR</span>
+          <span class="devBy">
+            Desarrollado por
+            <a
+              class="devLink"
+              href="https://www.krakendev.site"
+              target="_blank"
+              rel="noopener"
+              >KRAKEN DEV</a
+            >
+          </span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
